@@ -21,6 +21,7 @@ export const site = {
   phoneCoreTeam: "+91 99027 94849",
   internalRegistrationHref:
     "https://forms.cloud.microsoft/pages/responsepage.aspx?id=e3DJf4-dak-Fa664SP7xA3I-l0X_DodHgoJH4tTPebxUNjBYUEZHQUZFNDY0MTlHU0JKQkoxR0ozVi4u&route=shorturl",
+  externalRegistrationHref: "https://forms.gle/WQaPYHsESeigCLHZA",
 } as const;
 
 export type NavItem = {
@@ -319,11 +320,20 @@ export const ourTeam = {
   ] satisfies Department[],
 };
 
-// Sponsor placeholder
 export const sponsor = {
   heading: "Our Sponsors",
-  noteTitle: "Slot Reserved",
-  noteText: "Our sponsors are still being finalized. Check back soon!",
+  entries: [
+    {
+      name: "Bentley Systems",
+      tier: "Title Sponsor",
+      logo: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bentley_Systems_wordmark.svg",
+    },
+    {
+      name: "Cardiff University",
+      tier: "Gold Sponsor",
+      logo: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Cardiff_University_%28logo%29.svg",
+    },
+  ],
 };
 
 export const gallery = {
